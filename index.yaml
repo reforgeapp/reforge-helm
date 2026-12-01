@@ -2,6 +2,20 @@ apiVersion: v1
 entries:
   reforge:
   - apiVersion: v2
+    appVersion: 0.2.69
+    created: "2026-12-01T22:33:34.244658353Z"
+    description: Repository automation with bundled identity, database, and runner
+    digest: 17b61dfe8de67ce609ed2768ba227247e517a75533cdf0aae69d4c8676ad867a
+    home: https://github.com/reforgeapp/reforge
+    kubeVersion: '>=1.31.0-0'
+    name: reforge
+    sources:
+    - https://github.com/reforgeapp/reforge-helm
+    type: application
+    urls:
+    - https://github.com/reforgeapp/reforge-helm/releases/download/reforge-0.1.88/reforge-0.1.88.tgz
+    version: 0.1.88
+  - apiVersion: v2
     appVersion: 0.2.68
     created: "2026-12-01T05:25:32.089484661Z"
     description: Repository automation with bundled identity, database, and runner
@@ -1219,4 +1233,4 @@ entries:
     urls:
     - https://github.com/reforgeapp/reforge-helm/releases/download/reforge-0.1.1/reforge-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T05:25:32.089777544Z"
+generated: "2026-12-01T22:33:34.244876416Z"
