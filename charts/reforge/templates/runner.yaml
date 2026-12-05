@@ -87,7 +87,7 @@ spec:
       annotations:
         checksum/runner: {{ include "reforge.runtimeConfig" . | sha256sum }}
       labels:
-        {{- include "reforge.labels" . | nindent 8 }}
+        {{- include "reforge.podLabels" . | nindent 8 }}
         app.kubernetes.io/component: runner
     spec:
       serviceAccountName: {{ include "reforge.fullname" . }}-runner

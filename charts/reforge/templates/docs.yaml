@@ -14,7 +14,7 @@ spec:
   template:
     metadata:
       labels:
-        {{- include "reforge.labels" . | nindent 8 }}
+        {{- include "reforge.podLabels" . | nindent 8 }}
         app.kubernetes.io/component: docs
     spec:
       serviceAccountName: {{ include "reforge.fullname" . }}
