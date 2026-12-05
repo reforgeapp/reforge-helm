@@ -112,12 +112,12 @@ runner:
       bytes: 0
       storageClass: ""
       accessMode: ReadWriteOnce
-    agentImage: ghcr.io/reforgeapp/reforge-agent@sha256:7929ae5e88a81eec9ec5ee87a1a402cb9b0b7f6e68a5f8d4c967c1742e692e8e
+    agentImage: ghcr.io/reforgeapp/reforge-agent@sha256:6c71c226d6bcaf035de820777c4a998e498ca0db67a9bf257189f2bbe82f701d
     images:
-      go: ghcr.io/reforgeapp/reforge-workspace-go@sha256:85027dd637407f25bc30322e988e45a51e9caaa0e200d92dd40d163c5bb0d1f6
-      javascript: ghcr.io/reforgeapp/reforge-workspace-javascript@sha256:13ccd8d1c5ecdd3c9381f18f495a03add6f5374934b50da074c7cf67ad61ba76
-      python: ghcr.io/reforgeapp/reforge-workspace-python@sha256:fe1902d61b1604fbdd4d9c88e0fa723259c9206230d7a5a7b25f61b92641fa7d
-      maintenance: ghcr.io/reforgeapp/reforge-workspace-maintenance@sha256:cfb21c6351fe2bd2684dbca3b0c22d886cbc7c68e27f5fd4b33df882d84f5eae
+      go: ghcr.io/reforgeapp/reforge-workspace-go@sha256:5f933dcc2c665dd10f043be4faa76aaa54901ad46c7962b768ec734d4a7aa2e0
+      javascript: ghcr.io/reforgeapp/reforge-workspace-javascript@sha256:b003361998c6e579f71aa701036b7e626039f7cddea6ffe837188c9749314c3b
+      python: ghcr.io/reforgeapp/reforge-workspace-python@sha256:76e83767bbf863a5831ec381ab282819a75721990012f4ffbce0a9c97059d168
+      maintenance: ghcr.io/reforgeapp/reforge-workspace-maintenance@sha256:a0c1a3581713874ce1048d352a17c9a2336e92303f78e6ebdbc4426123fef62b
 control:
   binary: /app/reforge
   extraEnv: []
